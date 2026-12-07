@@ -19439,6 +19439,10 @@
     "value": "Alchemical Invulnerability",
     "desc": "10% of enemies are equipped with an impervious Elemental Barrier that can only be destroyed by an Amphor of the corresponding element."
   },
+  "AnemicShields": {
+    "value": "Anemic Shields",
+    "desc": "Maximum Shield and Overshield will not exceed 500."
+  },
   "AntiGuard": {
     "value": "Dropped Guard",
     "desc": "Warframe and ally Overguard gain reduced by 75%."
@@ -19455,7 +19459,7 @@
     "value": "Arbiters of Hexis"
   },
   "ArcadeAutomata": {
-    "value": "Arcade Automate",
+    "value": "Arcade Automata",
     "desc": "Enemy guns launch large, slow moving orbs instead of their usual ordnance."
   },
   "Armorless": {
@@ -19805,7 +19809,7 @@
   },
   "Voidburst": {
     "value": "Postmortal Surges",
-    "desc": "Slain enemies burts with Void energy."
+    "desc": "Slain enemies burst with Void energy."
   },
   "VolatileGrenades": {
     "value": "Hazardous Goods",
