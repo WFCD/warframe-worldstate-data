@@ -2248,5 +2248,25 @@
     "value": "Fortuna (Venus)",
     "enemy": "Corpus",
     "type": "Relay"
+  },
+  "TauNode104": {
+    "value": "Void Cascade (Fornax)",
+    "enemy": "Fornax Drowners",
+    "type": "Void Cascade"
+  },
+  "TauNode124": {
+    "value": "Survival (Fornax)",
+    "enemy": "Fornax Drowners",
+    "type": "Survival"
+  },
+  "TauNode155": {
+    "value": "Silica (Perita)",
+    "enemy": "Sump Dazannah",
+    "type": "Engineer Defense"
+  },
+  "TauNode156": {
+    "value": "Basalt (Perita)",
+    "enemy": "Sump Dazannah",
+    "type": "Convoy"
   }
 }

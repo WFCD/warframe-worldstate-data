@@ -266,6 +266,9 @@
   "/Lotus/StoreItems/Types/Recipes/WarframeRecipes/DagathSystemsComponent": {
     "value": "Dagath Systems"
   },
+  "/Lotus/StoreItems/Types/Recipes/WarframeRecipes/SentientBlueprint": {
+    "value": "Caliban Blueprint"
+  },
   "/Lotus/StoreItems/Types/Restoratives/Consumable/AssassinBait": {
     "value": "Stalker Beacon"
   },
@@ -738,6 +741,15 @@
   },
   "/Lotus/Types/Items/SyndicateDogTags/UniversalSyndicateDogTag": {
     "value": "Universal Medallion"
+  },
+  "/Lotus/Types/Recipes/WarframeRecipes/SentientChassisComponent": {
+    "value": "Caliban Chassis"
+  },
+  "/Lotus/Types/Recipes/WarframeRecipes/SentientHelmetComponent": {
+    "value": "Caliban Neuroptics"
+  },
+  "/Lotus/Types/Recipes/WarframeRecipes/SentientSystemsComponent": {
+    "value": "Caliban Systems"
   },
   "/Lotus/Types/StoreItems/Packages/AOTZSupporterPackA": {
     "value": "Emergence Pack"
