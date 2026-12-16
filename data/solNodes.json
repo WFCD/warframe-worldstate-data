@@ -2259,10 +2259,30 @@
     "enemy": "Fornax Drowners",
     "type": "Survival"
   },
-  "TauNode155": {
+  "TauNode151": {
+    "value": "Olivine (Perita)",
+    "enemy": "Sump Dazannah",
+    "type": "Exterminate"
+  },
+  "TauNode152": {
+    "value": "Ooid (Perita)",
+    "enemy": "Sump Dazannah",
+    "type": "Sandstorm Survival"
+  },
+  "TauNode153": {
+    "value": "Garnet (Perita)",
+    "enemy": "Sump Dazannah",
+    "type": "Assassination"
+  },
+  "TauNode154": {
     "value": "Silica (Perita)",
     "enemy": "Sump Dazannah",
     "type": "Engineer Defense"
+  },
+  "TauNode155": {
+    "value": "Coral (Perita)",
+    "enemy": "Sump Dazannah",
+    "type": "Harvest"
   },
   "TauNode156": {
     "value": "Basalt (Perita)",
