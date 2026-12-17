@@ -54,6 +54,7 @@ const solNodesSchema = {
         "Extermination (Archwing)",
         "Extermination",
         "Free Roam",
+        "Harvest",
         "Hijack",
         "Hive",
         "Hive Sabotage",
