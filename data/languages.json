@@ -671,13 +671,29 @@
     "value": "Whole Arsenal",
     "desc": "Get a kill with your Primary, Secondary and Melee weapons within 10 seconds."
   },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyBeastSlayer": {
+    "value": "Beast Slayer",
+    "desc": "Defeat the Orowyrm"
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyBowOffense": {
+    "value": "Bow Offense",
+    "desc": "Kill 150 enemies with a Primary Bow."
+  },
   "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyCollectHundredResources": {
     "value": "Gatherer",
     "desc": "Collect 4,000 Resources"
   },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyCollector": {
+    "value": "Collector",
+    "desc": "Collect 100 resources from Duviri"
+  },
   "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyCompleteRace": {
     "value": "Ollie Oop!",
     "desc": "Play Ollie's Crash Course and complete a race."
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyIDecree": {
+    "value": "I Decree",
+    "desc": "Collect 15 Decrees in a single Duviri session, or run of The Circuit."
   },
   "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyKillEnemiesWithHeadshots": {
     "value": "Not a Warning Shot",
@@ -687,9 +703,45 @@
     "value": "Kleptomaniac",
     "desc": "Open 30 Lockers"
   },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyPerplexed": {
+    "value": "Perplexed",
+    "desc": "Complete a puzzle in Duviri"
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyPickUpMedallion": {
+    "value": "The Hunt is On",
+    "desc": "Find 10 Syndicate Medallions. You can search by yourself or with a squad."
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyRequiemTotem": {
+    "value": "Ancient Obelisks",
+    "desc": "Activate 3 Requiem Obelisks on Deimos."
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyRifleOffense": {
+    "value": "Rifle Offense",
+    "desc": "Kill 150 enemies with a Primary Rifle."
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyShotgunOffense": {
+    "value": "Shotgun Offense",
+    "desc": "Kill 150 enemies with a Primary Shotgun."
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklySkeletonsInTheCloset": {
+    "value": "Skeletons in the Closet",
+    "desc": "Kill 50 Dax enemies in Duviri"
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklySniperOffense": {
+    "value": "Sniper Offense",
+    "desc": "Kill 150 enemies with a Primary Sniper Rifle."
+  },
   "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyToAshes": {
     "value": "To Ashes",
     "desc": "Dissolve an Arcane for Vosfor."
+  },
+  "/Lotus/Types/Challenges/Seasons/Weekly/SeasonWeeklyVoidNet": {
+    "value": "Void Net",
+    "desc": "Collect 30 Void Traces."
+  },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardBattleHardened": {
+    "value": "Battle Hardened",
+    "desc": "Complete The Perita Rebellion with 6 or more orders completed."
   },
   "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardCeremonialEvolution": {
     "value": "Ceremonial Evolution",
@@ -699,9 +751,37 @@
     "value": "Voluntary Specimen",
     "desc": "Complete a run of Deep Archimedea or Temporal Archimedea"
   },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardElementaryMyDear": {
+    "value": "Elementary, My Dear",
+    "desc": "Complete 3 successful Conversions in the Alchemy game mode."
+  },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardEternalGuardian": {
+    "value": "Eternal Guardian",
+    "desc": "Complete 2 Void Armageddon rounds."
+  },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardGoingDown": {
+    "value": "Going Down",
+    "desc": "Defeat Roathe in Descendia."
+  },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardHighGround": {
+    "value": "High Ground",
+    "desc": "Close 12 Ruptures in Void Flood"
+  },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardHoldTheMushrooms": {
+    "value": "Hold the Mushrooms",
+    "desc": "Collect 6 mushrooms from the Deepmines."
+  },
   "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardSpiderHunt": {
     "value": "Spider Hunt",
     "desc": "Complete an Isleweaver Duviri Mission."
+  },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardTreasureFromThePast": {
+    "value": "Treasure From The Past",
+    "desc": "Complete a Netracell."
+  },
+  "/Lotus/Types/Challenges/Seasons/WeeklyHard/SeasonWeeklyHardZarimanBountyHunter": {
+    "value": "Zariman Bounty Hunter",
+    "desc": "Complete 4 Bounties in the Zariman."
   },
   "/Lotus/Types/Gameplay/Events/RoadToTauEvent/RoadToTauEventPickup": {
     "value": "Moonflesh"
@@ -19722,6 +19802,27 @@
   "RadioLegion3Syndicate": {
     "value": "Glassmaker"
   },
+  "RadioLegionIntermission10Syndicate": {
+    "value": "Nora's Mix Volume 6"
+  },
+  "RadioLegionIntermission11Syndicate": {
+    "value": "Nora's Mix Volume 7"
+  },
+  "RadioLegionIntermission12Syndicate": {
+    "value": "Nora's Mix Volume 8"
+  },
+  "RadioLegionIntermission13Syndicate": {
+    "value": "Nora's Mix Volume 9"
+  },
+  "RadioLegionIntermission14Syndicate": {
+    "value": "Nora's Mix: Dreams of the Dead"
+  },
+  "RadioLegionIntermission15Syndicate": {
+    "value": "Nora's Mix: Time Tempests"
+  },
+  "RadioLegionIntermission16Syndicate": {
+    "value": "Amir's Shockwave"
+  },
   "RadioLegionIntermission2Syndicate": {
     "value": "Intermission II"
   },
@@ -19736,6 +19837,15 @@
   },
   "RadioLegionIntermission6Syndicate": {
     "value": "Nora's Mix Volume 2"
+  },
+  "RadioLegionIntermission7Syndicate": {
+    "value": "Nora's Mix Volume 3"
+  },
+  "RadioLegionIntermission8Syndicate": {
+    "value": "Nora's Mix Volume 4"
+  },
+  "RadioLegionIntermission9Syndicate": {
+    "value": "Nora's Mix Volume 5"
   },
   "RadioLegionIntermissionSyndicate": {
     "value": "Intermission"
