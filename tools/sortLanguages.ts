@@ -58,7 +58,7 @@ await writeFile(
 );
 await writeFile(
   join(dataDir, "languages.json"),
-  JSON.stringify(sortedData, undefined, 2),
+  `${JSON.stringify(sortedData, undefined, 2)}\n`,
 );
 
 console.log("language.json has been sorted!");

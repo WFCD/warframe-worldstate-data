@@ -146,8 +146,14 @@
   "/Lotus/StoreItems/Types/Gameplay/NarmerSorties/ArchonCrystalNira": {
     "value": "Amber Archon Shard"
   },
+  "/Lotus/StoreItems/Types/Gameplay/NarmerSorties/ArchonCrystalOrange": {
+    "value": "Topaz Archon Shard"
+  },
   "/Lotus/StoreItems/Types/Items/MiscItems/WeaponMeleeArcaneUnlocker": {
     "value": "Melee Arcane Adapter"
+  },
+  "/Lotus/StoreItems/Types/Items/MiscItems/WeaponPrimaryArcaneUnlocker": {
+    "value": "Primary Arcane Adapter"
   },
   "/Lotus/StoreItems/Types/Items/MiscItems/WeaponSecondaryArcaneUnlocker": {
     "value": "Secondary Arcane Adapter"
@@ -804,6 +810,12 @@
   "/Lotus/Types/Gameplay/Tau/Resources/TwelveResourceCurrencyItem": {
     "value": "Marks of Valiance"
   },
+  "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxDogTagAce": {
+    "value": "Fornax Alliance Ace Card"
+  },
+  "/Lotus/Types/Gameplay/TauFornax/Resources/TauFornaxResourceChips": {
+    "value": "Chips"
+  },
   "/Lotus/Types/Gameplay/Venus/Resources/CorpusWidgetAItem": {
     "value": "Gyromag Systems"
   },
@@ -813,8 +825,14 @@
   "/Lotus/Types/Gameplay/Venus/Resources/CorpusWidgetCItem": {
     "value": "Repeller Systems"
   },
+  "/Lotus/Types/Items/MiscItems/FormaUmbra": {
+    "value": "Umbra Forma"
+  },
   "/Lotus/Types/Items/MiscItems/WaterFightBucks": {
     "value": "Nakak Pearls"
+  },
+  "/Lotus/Types/Items/MiscItems/WeaponPrimaryArcaneUnlocker": {
+    "value": "Primary Arcane Adapter"
   },
   "/Lotus/Types/Items/MiscItems/WeaponUtilityUnlocker": {
     "value": "Exilus Weapon Adapter"
@@ -873,6 +891,9 @@
   "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVHildrynPrimeSinglePack": {
     "value": "Hildryn Prime Pack"
   },
+  "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVHydroidPrimeSinglePack": {
+    "value": "Hydroid Prime Pack"
+  },
   "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVLarkspurGravimag": {
     "value": "Larkspur Prime"
   },
@@ -896,6 +917,12 @@
   },
   "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVRanshaPrimeArmorSet": {
     "value": "Ransha Prime Armor Set"
+  },
+  "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVSevagothHydroidPrimeDualPack": {
+    "value": "Sevagoth & Hydroid Prime Dual Pack"
+  },
+  "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVSevagothPrimeSinglePack": {
+    "value": "Sevagoth Prime Pack"
   },
   "/Lotus/Types/StoreItems/Packages/MegaPrimeVault/MPVTargisPrimeArmorSet": {
     "value": "Targis Prime Armor Set"
