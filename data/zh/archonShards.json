@@ -3,7 +3,7 @@
     "value": "蔚蓝",
     "upgradeTypes": {
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeHealthMax": {
-        "value": "+ 150% 生命"
+        "value": "+ 150 生命"
       },
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeShieldMax": {
         "value": "+ 150 护盾"
@@ -63,7 +63,7 @@
     "value": "黄玉",
     "upgradeTypes": {
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeHPBoostFromImpact": {
-        "value": "使用爆炸伤害击杀的每个敌人可增加 2 生命值，最多增加 450 最大生命值"
+        "value": "使用爆炸伤害击杀的每个敌人可增加 1 生命值，最多增加 300 最大生命值"
       },
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeBlastProc": {
         "value": "使用爆炸伤害击杀一个敌人恢复 5 护盾值"
@@ -114,7 +114,7 @@
     "value": "Tau融造的蔚蓝",
     "upgradeTypes": {
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeHealthMaxMythic": {
-        "value": "+ 225% 生命"
+        "value": "+ 225 生命"
       },
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeShieldMaxMythic": {
         "value": "+ 225 护盾"

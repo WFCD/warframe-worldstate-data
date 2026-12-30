@@ -3,7 +3,7 @@
     "value": "Celeste",
     "upgradeTypes": {
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeHealthMax": {
-        "value": "+150% Salud"
+        "value": "+150 Salud"
       },
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeShieldMax": {
         "value": "+150 Capacidad de Escudos"
@@ -63,7 +63,7 @@
     "value": "Topacio",
     "upgradeTypes": {
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeHPBoostFromImpact": {
-        "value": "Recupera 2 de Salud por cada enemigo asesinado con Daño Explosivo. Máximo 450 de Salud."
+        "value": "Recupera 1 de Salud por cada enemigo asesinado con Daño Explosivo. Máximo 300 de Salud."
       },
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeBlastProc": {
         "value": "Regenera +5 de Escudos por cada enemigo asesinado con Daño Explosivo."
@@ -114,7 +114,7 @@
     "value": "Celeste Tauforjado",
     "upgradeTypes": {
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeHealthMaxMythic": {
-        "value": "+225% de Salud"
+        "value": "+225 de Salud"
       },
       "/Lotus/Upgrades/Invigorations/ArchonCrystalUpgrades/ArchonCrystalUpgradeWarframeShieldMaxMythic": {
         "value": "+225 Capacidad de Escudos"
